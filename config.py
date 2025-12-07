@@ -1,0 +1,23 @@
+DATASETS_DIR = "datasets"
+FILE_PATH = "chat_data.jsonl"
+VOCAB_PATH = "vocab.pkl"
+WEIGHTS_PATH = "model_weights.weights.h5"
+
+SYS_TOKEN = "<|system|>"
+USR_TOKEN = "<|user|>"
+BOT_TOKEN = "<|bot|>"
+SPECIAL_TOKENS = [SYS_TOKEN, USR_TOKEN, BOT_TOKEN]
+
+VOCAB_SIZE = 10000
+MAX_LEN = 64
+
+EMBED_DIM = 128
+NUM_HEADS = 4
+FF_DIM = 256
+
+NUM_LAYERS = 2
+DROPOUT = 0.1
+
+BATCH_SIZE = 32
+EPOCHS = 10
+LEARNING_RATE = 2e-3
